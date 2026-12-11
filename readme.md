@@ -4,6 +4,4 @@
 
 ### [→ sharp terminal](https://app.sharpaio.com)
 
-[![X](https://img.shields.io/badge/@FlowGoCrazy-000?style=flat-square&logo=x&logoColor=white)](https://x.com/FlowGoCrazy)
-
 </div>
